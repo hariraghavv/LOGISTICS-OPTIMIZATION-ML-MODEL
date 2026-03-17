@@ -1,0 +1,56 @@
+1. pandas
+- Used in all files
+- Reads the CSV dataset file
+- Creates dataframes from shipment data
+- Cleans and organizes rows and columns
+- Saves predictions to CSV file
+
+2. numpy
+- Used in all files
+- Does all number calculations
+- Creates arrays for model training
+- Calculates delay, risk and delivery time
+- Used for random data generation in dataset
+
+3. scikit-learn
+- Used in train_models.py
+- Builds Random Forest Regressor for delivery time
+- Builds Random Forest Classifier for delay risk
+- Builds Gradient Boosting Regressor for demand
+- Splits data into training and testing sets
+- Calculates accuracy scores and metrics
+
+4. matplotlib
+- Used in train_models.py
+- Saves feature importance charts as PNG
+- Creates bar charts for each model
+- Saves 3 importance plots to plots/ folder
+- Runs without screen using Agg backend
+
+5. seaborn
+- Used in train_models.py
+- Saves confusion matrix as PNG
+- Makes charts look better and cleaner
+- Used for color styling in bar charts
+- Saves delay confusion matrix to plots/ folder
+
+6. joblib
+- Used in train_models.py and predict.py
+- Saves trained models as pkl files
+- Loads saved models when prediction starts
+- Saves label encoders as pkl file
+- Loads label encoders during inference
+
+7. flask
+- Used in api.py
+- Builds the entire API server
+- Creates 3 routes GET POST and demo
+- Receives JSON data from web application
+- Sends prediction result back as JSON
+
+8. flask-cors
+- Used in api.py
+- Allows other laptops to connect to API
+- Removes cross origin request errors
+- Lets any frontend framework connect
+- Required for web app on another laptop
